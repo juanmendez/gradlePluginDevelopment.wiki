@@ -14,12 +14,12 @@ Provide
 	dependencies{
 		classpath "info.juanmendez:weather-plugin:0.2-SNAPSHOT"
 	}
-}
+}`
 
 
-apply plugin: 'info.juanmendez.weather.plugin'
+`apply plugin: 'info.juanmendez.weather.plugin'`
 
-weather{
+`weather{
 	developer = "Juan Mendez"
 	cities_dir = "${project.projectDir}/src/main/resources/cities"
 	map_json = "${project.projectDir}/src/main/resources/map.json"
