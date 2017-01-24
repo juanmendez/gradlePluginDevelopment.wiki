@@ -5,4 +5,4 @@ Provide
 * cities_dir (directory to store json files)
 * map_json (path to a json file having {id:"yourApiSecretKey"} )
 
-There is now a demo using an Android project which is found [here](https://github.com/juanmendez/gradlePluginDevelopment/tree/master/demo/androidDemo)
+There is now a demo using an Android project which is found [here](https://github.com/juanmendez/gradlePluginDevelopment/blob/master/demo/client.build.gradle)
